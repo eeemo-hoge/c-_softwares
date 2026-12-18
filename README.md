@@ -1,11 +1,11 @@
-# c-_softwares
+# c++_softwares
 
 ## Over view
 A repository that contain some soft wares written by mainly c++.
 
 ### Softwares. 
 1. file manager.
-
+About "file manager"
 <img src="filemanager/Images/filemanager.png" width="200" alt="File manager" />
 
 #### [ Explanation ]
